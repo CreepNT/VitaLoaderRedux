@@ -114,6 +114,9 @@ Make sure to pass `-PGHIDRA_INSTALL_DIR=<path to Ghidra install>` if the environ
 
 Since extension release 1.09, building the extension for a version of Ghidra earlier than 12.0 is not supported.
 
+Since extension release 1.10, the extension is build for Ghidra version 12.1.3 and higher in CI.
+The extension might still build for Ghidra versions older than 12.1.3, but compatibility with versions is not guaranteed.
+
 ## Bug reports
 Please report any error encountered with Redux in the [Issues Tracker](https://github.com/CreepNT/VitaLoaderRedux/issues).
 
